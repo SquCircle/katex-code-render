@@ -1,0 +1,4 @@
+This file has no language grammar.
+It uses plain text highlighting (foreground color only).
+
+No keywords, strings, or numbers are colored.

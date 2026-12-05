@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+node/node_modules/
+output/_smoke_*.md
+output/factorial_js_test.md

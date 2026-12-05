@@ -1,0 +1,10 @@
+{
+  "name": "code2katex-node-tokenizer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Optional vscode-textmate/Oniguruma tokenizer backend for code2katex.py",
+  "dependencies": {
+    "vscode-oniguruma": "^2.0.1",
+    "vscode-textmate": "^9.2.0"
+  }
+}
