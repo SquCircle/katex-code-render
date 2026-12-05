@@ -335,6 +335,6 @@ python3 tests/smoke_test.py
 
 ## 许可
 
-MIT License，Copyright (c) 2026 katex-code-render contributors，见 [LICENSE](LICENSE)。
+MIT License，Copyright (c) 2026 SquCiecle，见 [LICENSE](LICENSE)。
 
 语法文件、主题文件和示例代码的版权归各自作者所有。
