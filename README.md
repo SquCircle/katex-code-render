@@ -1,4 +1,4 @@
-# code2katex
+# KaTex Code Render
 
 把代码文件交给 VSCode / TextMate 的语法高亮定义（`.tmLanguage.json`、
 `.tmLanguage`）分词，再按主题渲染成 **KaTeX** 代码，导出为 Markdown。
