@@ -3,6 +3,8 @@
 把代码文件交给 VSCode / TextMate 的语法高亮定义（`.tmLanguage.json`、
 `.tmLanguage`）分词，再按主题渲染成 **KaTeX** 代码，导出为 Markdown。
 
+仓库：<https://github.com/SquCircle/katex-code-render>
+
 输出示例：
 
 ```latex
@@ -89,6 +91,17 @@ cd ..
 版本写在 `node/package.json`。
 
 ## 快速开始
+
+### 获取代码
+
+```bash
+git clone https://github.com/SquCircle/katex-code-render.git
+cd katex-code-render
+```
+
+后续命令都在仓库根目录执行。
+
+### 运行
 
 ```bash
 # 最简：自动选语法 + 2026-dark + Node（可用时）+ 自动分块
@@ -322,6 +335,6 @@ python3 tests/smoke_test.py
 
 ## 许可
 
-MIT License，见 [LICENSE](LICENSE)。
+MIT License，Copyright (c) 2026 katex-code-render contributors，见 [LICENSE](LICENSE)。
 
 语法文件、主题文件和示例代码的版权归各自作者所有。
